@@ -1,0 +1,125 @@
+{
+  "source_repo": "frappe/frappe",
+  "source_url": "https://github.com/frappe/frappe",
+  "audit_date": "2026-12-03T08:07:38.835427",
+  "scanner_version": "1.3.0",
+  "findings_count": 14,
+  "severity_breakdown": {
+    "CRITICAL": 10,
+    "HIGH": 4
+  },
+  "findings": [
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "frappe/tests/test_document.py",
+      "line": 1061
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "frappe/tests/test_document.py",
+      "line": 1371
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "frappe/tests/test_document.py",
+      "line": 1382
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "frappe/tests/test_document.py",
+      "line": 1390
+    },
+    {
+      "id": "JS-EVAL-001",
+      "name": "Code injection via eval()",
+      "severity": "CRITICAL",
+      "cwe": "CWE-95",
+      "file": "studio/frontend/src/runtime/pages/pageScope.ts",
+      "line": 280
+    },
+    {
+      "id": "JS-EVAL-001",
+      "name": "Code injection via eval()",
+      "severity": "CRITICAL",
+      "cwe": "CWE-95",
+      "file": "studio/frontend/src/runtime/pages/pageScope.ts",
+      "line": 618
+    },
+    {
+      "id": "JS-EVAL-001",
+      "name": "Code injection via eval()",
+      "severity": "CRITICAL",
+      "cwe": "CWE-95",
+      "file": "studio/frontend/src/runtime/pages/pageScope.ts",
+      "line": 646
+    },
+    {
+      "id": "JS-EVAL-001",
+      "name": "Code injection via eval()",
+      "severity": "CRITICAL",
+      "cwe": "CWE-95",
+      "file": "studio/frontend/src/runtime/pages/pageScope.ts",
+      "line": 677
+    },
+    {
+      "id": "JS-EVAL-001",
+      "name": "Code injection via eval()",
+      "severity": "CRITICAL",
+      "cwe": "CWE-95",
+      "file": "studio/frontend/src/runtime/pages/pageScope.ts",
+      "line": 700
+    },
+    {
+      "id": "JS-EVAL-001",
+      "name": "Code injection via eval()",
+      "severity": "CRITICAL",
+      "cwe": "CWE-95",
+      "file": "studio/frontend/src/runtime/pages/pageScope.ts",
+      "line": 729
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "frappe/tests/test_twofactor_login.py",
+      "line": 20
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "frappe/studio/export.py",
+      "line": 33
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "frappe/studio/export.py",
+      "line": 50
+    },
+    {
+      "id": "JS-XSS-001",
+      "name": "DOM XSS via innerHTML",
+      "severity": "HIGH",
+      "cwe": "CWE-79",
+      "file": "frappe/public/js/frappe/ui/components/stepper.js",
+      "line": 191
+    }
+  ]
+}
